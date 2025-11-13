@@ -1,0 +1,1 @@
+export const VENDOR_BASE_URl = "api/vendors";
